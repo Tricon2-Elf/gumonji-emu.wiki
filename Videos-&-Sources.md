@@ -7,6 +7,8 @@
 - https://www.youtube.com/watch?v=_-oot450sQs
 - https://www.youtube.com/watch?v=-sJYlQOdF00
 
+- https://www.flickr.com/photos/kaanee/5912645/
+
 # Sources
 - https://www.4gamer.net/patch/demo/gumonji/gumonji.html
 - https://game.watch.impress.co.jp/docs/20050830/cedec1.htm
