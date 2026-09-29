@@ -14,4 +14,4 @@ https://game.watch.impress.co.jp/docs/20060123/gumonji.htm
 https://game.watch.impress.co.jp/docs/20040827/gumo.htm
 https://game.watch.impress.co.jp/docs/20040722/gumonj.htm
 https://game.watch.impress.co.jp/docs/20040315/gumo.htm
-https://www.researchgate.net/figure/An-overview-of-gumonji-Q_fig3_221524095
+(https://www.researchgate.net/figure/An-overview-of-gumonji-Q_fig3_221524095)
