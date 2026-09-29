@@ -15,3 +15,4 @@
 - https://game.watch.impress.co.jp/docs/20040722/gumonj.htm
 - https://game.watch.impress.co.jp/docs/20040315/gumo.htm
 - https://www.researchgate.net/figure/An-overview-of-gumonji-Q_fig3_221524095
+- [Participatory_Simulation_Environment_gumonjiQ_A_Ne.pdf](https://github.com/user-attachments/files/32794040/Participatory_Simulation_Environment_gumonjiQ_A_Ne.pdf)
